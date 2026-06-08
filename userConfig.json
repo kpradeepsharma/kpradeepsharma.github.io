@@ -1,0 +1,293 @@
+{
+  "profile": {
+    "name": "Pradeep Sharma",
+    "role": "Solution Architect",
+    "roleFull": "Solution Architect · Azure & AI",
+    "greeting": "Hello, this is",
+    "tagline": "I architect and deliver enterprise-scale technology solutions across cloud, application modernization, and digital transformation — turning complex business needs into scalable, secure, high-performing systems.",
+    "location": "Noida, India",
+    "email": "kpradeepsharma@hotmail.com",
+    "photo": "images/DP.jpg",
+    "resume": "PradeepSharma-Resume.pdf"
+  },
+  "social": [
+    {
+      "href": "mailto:kpradeepsharma@hotmail.com",
+      "icon": "bi-envelope-at",
+      "label": "Email",
+      "text": "kpradeepsharma@hotmail.com"
+    },
+    {
+      "href": "https://www.linkedin.com/in/pradeep-k-sharma/",
+      "icon": "bi-linkedin",
+      "label": "LinkedIn",
+      "text": "/pradeep-k-sharma"
+    },
+    {
+      "href": "https://github.com/pradeep-k-sharma/",
+      "icon": "bi-github",
+      "label": "GitHub",
+      "text": "/pradeep-k-sharma"
+    },
+    {
+      "href": "https://techcommunity.microsoft.com/users/pradeepsharma/1742551/",
+      "icon": "bi-microsoft",
+      "label": "MS Tech Community",
+      "text": "/pradeepsharma"
+    }
+  ],
+  "heroCode": {
+    "objectName": "architect",
+    "lines": [
+      { "key": "name", "value": "Pradeep Sharma", "type": "string" },
+      { "key": "role", "value": "Solution Architect", "type": "string" },
+      { "key": "experience", "value": "16+ years", "type": "string" },
+      { "key": "stack", "value": ["Azure", "ASP.NET Core", "SQL Server", "Azure OpenAI", "DevOps"], "type": "array" },
+      { "key": "strategicThinker", "value": true, "type": "bool" },
+      { "key": "handsOnTechnical", "value": true, "type": "bool" },
+      { "key": "certifiedBy", "value": ["Microsoft", "PMI", "LinkedIn"], "type": "array" }
+    ]
+  },
+  "highlights": [
+    { "value": "16+", "label": "Years of Experience" },
+    { "value": "Azure", "label": "Cloud & AI Architect" },
+    { "value": "3", "label": "Global Organizations" },
+    { "value": "15+", "label": "Badges & Certifications" }
+  ],
+  "summary": [
+    "I am a Solution Architect with over 16 years of experience in designing, architecting, and delivering enterprise-scale technology solutions across cloud, application modernization, and digital transformation initiatives. My passion lies in translating complex business requirements into scalable, secure, and high-performing technology solutions that create measurable business value.",
+    "Over the years, I have successfully led cloud transformation programs, modernized legacy applications, and architected mission-critical solutions using Microsoft Azure, ASP.NET Core, SQL Server, AI-powered services, and modern DevOps practices. I combine strategic thinking with hands-on technical expertise to ensure that solutions are aligned with business objectives, governance standards, security requirements, and long-term scalability goals.",
+    "I enjoy collaborating with business stakeholders, executive leadership, and cross-functional teams to define technology roadmaps, establish architectural best practices, and drive innovation through emerging technologies. My experience spans solution architecture, cloud strategy, enterprise integration, application modernization, AI adoption, and technology leadership.",
+    "I hold multiple certifications from Microsoft, PMI, and LinkedIn Learning, and actively contribute to the Microsoft Tech Community. My areas of focus include Azure Architecture, Azure App Services, Azure SignalR, Azure OpenAI, Cognitive Services, Sustainability Cloud, Cloud Governance, Enterprise Integration, and AI-driven solution design."
+  ],
+  "focusTags": [
+    "#SolutionArchitect",
+    "#EnterpriseArchitecture",
+    "#Azure",
+    "#CloudTransformation",
+    "#DigitalTransformation",
+    "#AI",
+    "#AzureOpenAI",
+    "#ApplicationModernization",
+    "#CloudGovernance",
+    "#TechnologyStrategy",
+    "#Leadership",
+    "#DevOps"
+  ],
+  "skillsConfig": [
+    { "text": "Solution Architecture" },
+    { "text": "Enterprise Architecture" },
+    { "text": "Microsoft Azure Cloud" },
+    { "text": "Azure Architecture" },
+    { "text": "Azure App Services" },
+    { "text": "Azure OpenAI Services" },
+    { "text": "Azure Cognitive Services" },
+    { "text": "Azure SignalR Services" },
+    { "text": "Azure Storage" },
+    { "text": "Azure DevOps" },
+    { "text": "Azure Automation" },
+    { "text": "Cloud Governance" },
+    { "text": "Cloud Strategy" },
+    { "text": "Enterprise Integration" },
+    { "text": "Application Modernization" },
+    { "text": "Digital Transformation" },
+    { "text": "AI Solution Design" },
+    { "text": "Sustainability Cloud" },
+    { "text": "ASP.NET Core" },
+    { "text": "SQL Server" },
+    { "text": "Solution Design" },
+    { "text": "Technology Leadership" },
+    { "text": "Agile / Scrum" }
+  ],
+  "experienceConfig": [
+    {
+      "company": "Microsoft",
+      "jobTitle": "Senior WebApps Engineer",
+      "date": "Feb 2022 - Present",
+      "location": "Noida, India",
+      "imageSrc": "images/Company/Microsoft.jpg"
+    },
+    {
+      "company": "Mercer Consulting India Pvt Ltd",
+      "jobTitle": "Technical Project Manager",
+      "date": "June 2013 - Feb 2022",
+      "location": "Noida, India",
+      "imageSrc": "images/Company/MMC.png"
+    },
+    {
+      "company": "HCL Technologies",
+      "jobTitle": "Software Engineer",
+      "date": "Apr 2010 - Jun 2013",
+      "location": "Noida, India",
+      "imageSrc": "images/Company/HCL.png"
+    }
+  ],
+  "educationConfig": [
+    {
+      "institution": "Dr. Bhim Rao Ambedkar University",
+      "degree": "Bachelor of Computer Science",
+      "detail": "Bachelor's Degree",
+      "imageSrc": "images/Company/dbrau.png"
+    }
+  ],
+  "blogConfig": [
+    {
+      "title": "Architecting Scalable Solutions on Microsoft Azure",
+      "excerpt": "A practical look at the architectural patterns, governance guardrails, and design decisions behind enterprise-grade Azure workloads.",
+      "date": "Jun 8, 2026",
+      "readTime": "6 min read",
+      "tag": "Azure Architecture",
+      "url": "blog-post.html?post=architecting-scalable-solutions-on-azure"
+    },
+    {
+      "title": "Bringing Azure OpenAI into Enterprise Applications",
+      "excerpt": "How to adopt AI-powered services responsibly — covering security, prompt design, cost control, and integration patterns.",
+      "date": "May 20, 2026",
+      "readTime": "5 min read",
+      "tag": "AI & OpenAI",
+      "url": "blog-post.html?post=azure-openai-in-enterprise-applications"
+    },
+    {
+      "title": "A Pragmatic Approach to Application Modernization",
+      "excerpt": "Strategies for modernizing legacy applications without disrupting the business — from assessment to incremental migration.",
+      "date": "May 2, 2026",
+      "readTime": "7 min read",
+      "tag": "Modernization",
+      "url": "blog-post.html?post=pragmatic-application-modernization"
+    },
+    {
+      "title": "ASP.NET Temp File Accumulation on Servers",
+      "excerpt": "Why the Temporary ASP.NET Files folder can grow to 100 GB, what causes it, and how to safely reclaim the space.",
+      "date": "Nov 28, 2023",
+      "readTime": "2 min read",
+      "tag": "Performance",
+      "url": "blog-post.html?post=asp-net-temp-file-accumulation"
+    },
+    {
+      "title": "Capturing Circular ProcMon Logs for Intermittent Issues",
+      "excerpt": "Use Process Monitor's circular overwrite mode to catch hard-to-reproduce problems without generating enormous log files.",
+      "date": "Oct 1, 2024",
+      "readTime": "3 min read",
+      "tag": "Diagnostics",
+      "url": "blog-post.html?post=capture-circular-procmon-logs"
+    },
+    {
+      "title": "Troubleshooting High CPU in IIS Worker Processes",
+      "excerpt": "A practical guide to isolating high CPU in w3wp.exe and collecting the right ETW traces or memory dumps without making things worse.",
+      "date": "Sep 12, 2024",
+      "readTime": "4 min read",
+      "tag": "Performance",
+      "url": "blog-post.html?post=high-cpu-iis-worker-processes"
+    }
+  ],
+  "badgeConfig": [
+    {
+      "imageUrl": "images/Badges/01-PS.png",
+      "fallbackImageUrl": "images/Badges/Badge_Fallback.png",
+      "altText": "Microsoft Certified: Azure Fundamentals",
+      "title": "Azure Fundamentals"
+    },
+    {
+      "imageUrl": "images/Badges/01-PS.png",
+      "fallbackImageUrl": "images/Badges/Badge_Fallback.png",
+      "altText": "Microsoft Certified: Azure AI Fundamentals",
+      "title": "Azure AI Fundamentals"
+    },
+    {
+      "imageUrl": "images/Badges/02-PS.png",
+      "fallbackImageUrl": "images/Badges/Badge_Fallback.png",
+      "altText": "Hackathon Participant 2022",
+      "title": "Hackathon Participant 2022"
+    },
+    {
+      "imageUrl": "images/Badges/03-PS.png",
+      "fallbackImageUrl": "images/Badges/Badge_Fallback.png",
+      "altText": "Hackathon Participant 2023",
+      "title": "Hackathon Participant 2023"
+    },
+    {
+      "imageUrl": "images/Badges/04-PS.jpg",
+      "fallbackImageUrl": "images/Badges/Badge_Fallback.png",
+      "altText": "Microsoft Certified: SkillUp AI",
+      "title": "Microsoft Certified: SkillUp AI"
+    },
+    {
+      "imageUrl": "images/Badges/05-PS.jpg",
+      "fallbackImageUrl": "images/Badges/Badge_Fallback.png",
+      "altText": "PMI Certified: Generative AI for Project Managers",
+      "title": "Generative AI for Project Managers"
+    },
+    {
+      "imageUrl": "images/Badges/06-PS.png",
+      "fallbackImageUrl": "images/Badges/Badge_Fallback.png",
+      "altText": "New Kusto Detective",
+      "title": "New Kusto Detective"
+    },
+    {
+      "imageUrl": "images/Badges/07-PS.png",
+      "fallbackImageUrl": "images/Badges/Badge_Fallback.png",
+      "altText": "Kusto Detective I",
+      "title": "Kusto Detective I"
+    },
+    {
+      "imageUrl": "images/Badges/08-PS.png",
+      "fallbackImageUrl": "images/Badges/Badge_Fallback.png",
+      "altText": "Kusto Detective Agency Onboarding",
+      "title": "Kusto Detective Agency Onboarding"
+    },
+    {
+      "imageUrl": "images/Badges/09-PS.png",
+      "fallbackImageUrl": "images/Badges/Badge_Fallback.png",
+      "altText": "Azure Data Explorer in One Day",
+      "title": "Azure Data Explorer in One Day"
+    },
+    {
+      "imageUrl": "images/Badges/11-PS.png",
+      "fallbackImageUrl": "images/Badges/Badge_Fallback.png",
+      "altText": "Kusto Detective new rank",
+      "title": "Kusto Detective Rank"
+    },
+    {
+      "imageUrl": "images/Badges/12-PS.png",
+      "fallbackImageUrl": "images/Badges/Badge_Fallback.png",
+      "altText": "Microsoft SME for IIS",
+      "title": "Microsoft SME for IIS"
+    },
+    {
+      "imageUrl": "images/Badges/13-PS.png",
+      "fallbackImageUrl": "images/Badges/Badge_Fallback.png",
+      "altText": "Microsoft SME for Azure SignalR",
+      "title": "Microsoft SME for Azure SignalR"
+    },
+    {
+      "imageUrl": "images/Badges/14-PS.png",
+      "fallbackImageUrl": "images/Badges/Badge_Fallback.png",
+      "altText": "Microsoft SME for Azure BOT",
+      "title": "Microsoft SME for Azure BOT"
+    },
+    {
+      "imageUrl": "images/Badges/15-PS.png",
+      "fallbackImageUrl": "images/Badges/Badge_Fallback.png",
+      "altText": "Microsoft Cyber Strong",
+      "title": "Microsoft Cyber Strong"
+    },
+    {
+      "imageUrl": "images/Badges/16-PS.png",
+      "fallbackImageUrl": "images/Badges/Badge_Fallback.png",
+      "altText": "Microsoft Build Your Kernel",
+      "title": "Microsoft Build Your Kernel"
+    }
+  ],
+  "certificateConfig": [
+    { "imageUrl": "images/Certificates/01-PSC.png", "altText": "Certificate 1" },
+    { "imageUrl": "images/Certificates/02-PSC.png", "altText": "Certificate 2" },
+    { "imageUrl": "images/Certificates/03-PSC.png", "altText": "Certificate 3" },
+    { "imageUrl": "images/Certificates/04-PSC.png", "altText": "Certificate 4" },
+    { "imageUrl": "images/Certificates/05-PSC.png", "altText": "Certificate 5" },
+    { "imageUrl": "images/Certificates/06-PSC.png", "altText": "Certificate 6" }
+  ],
+  "github": {
+    "overview": "https://raw.githubusercontent.com/pradeep-k-sharma/github-stats/main/generated/overview.svg#kd-darkmode",
+    "languages": "https://raw.githubusercontent.com/pradeep-k-sharma/github-stats/main/generated/languages.svg#kd-darkmode"
+  }
+}

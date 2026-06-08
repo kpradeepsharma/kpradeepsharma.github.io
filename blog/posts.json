@@ -1,0 +1,174 @@
+{
+  "posts": [
+    {
+      "slug": "architecting-scalable-solutions-on-azure",
+      "title": "Architecting Scalable Solutions on Microsoft Azure",
+      "excerpt": "A practical look at the architectural patterns, governance guardrails, and design decisions behind enterprise-grade Azure workloads.",
+      "date": "2026-06-08",
+      "readTime": "6 min read",
+      "tag": "Azure Architecture",
+      "likes": 0,
+      "author": "Pradeep Sharma"
+    },
+    {
+      "slug": "azure-openai-in-enterprise-applications",
+      "title": "Bringing Azure OpenAI into Enterprise Applications",
+      "excerpt": "How to adopt AI-powered services responsibly — covering security, prompt design, cost control, and integration patterns.",
+      "date": "2026-05-20",
+      "readTime": "5 min read",
+      "tag": "AI & OpenAI",
+      "likes": 0,
+      "author": "Pradeep Sharma"
+    },
+    {
+      "slug": "pragmatic-application-modernization",
+      "title": "A Pragmatic Approach to Application Modernization",
+      "excerpt": "Strategies for modernizing legacy applications without disrupting the business — from assessment to incremental migration.",
+      "date": "2026-05-02",
+      "readTime": "7 min read",
+      "tag": "Modernization",
+      "likes": 0,
+      "author": "Pradeep Sharma"
+    },
+    {
+      "slug": "asp-net-temp-file-accumulation",
+      "title": "ASP.NET Temp File Accumulation on Servers",
+      "excerpt": "Why the Temporary ASP.NET Files folder can grow to 100 GB, what causes it, and how to safely reclaim the space.",
+      "date": "2023-11-28",
+      "readTime": "2 min read",
+      "tag": "Performance",
+      "likes": 10,
+      "author": "Pradeep Sharma"
+    },
+    {
+      "slug": "capture-circular-procmon-logs",
+      "title": "Capturing Circular ProcMon Logs for Intermittent Issues",
+      "excerpt": "Use Process Monitor's circular overwrite mode to catch hard-to-reproduce problems without generating enormous log files.",
+      "date": "2024-10-01",
+      "readTime": "3 min read",
+      "tag": "Diagnostics",
+      "likes": 9,
+      "author": "Pradeep Sharma"
+    },
+    {
+      "slug": "http-request-smuggling",
+      "title": "HTTP Request Smuggling in Microsoft IIS",
+      "excerpt": "What the request smuggling vulnerability is and how to enable the built-in HTTP.sys filter that mitigates it.",
+      "date": "2023-11-28",
+      "readTime": "2 min read",
+      "tag": "Security",
+      "likes": 9,
+      "author": "Pradeep Sharma"
+    },
+    {
+      "slug": "iis-short-name-enumeration",
+      "title": "IIS Short Name (8.3) Enumeration",
+      "excerpt": "How attackers probe for hidden files using 8.3 short names, and the NTFS registry setting that shuts the technique down.",
+      "date": "2023-11-27",
+      "readTime": "2 min read",
+      "tag": "Security",
+      "likes": 9,
+      "author": "Pradeep Sharma"
+    },
+    {
+      "slug": "capture-wireshark-traces",
+      "title": "Capturing Simultaneous Wireshark Traces from Client and Server",
+      "excerpt": "Get the full picture of a network issue by capturing matched client-side and server-side traces at the same time.",
+      "date": "2024-09-14",
+      "readTime": "2 min read",
+      "tag": "Networking",
+      "likes": 8,
+      "author": "Pradeep Sharma"
+    },
+    {
+      "slug": "high-cpu-iis-worker-processes",
+      "title": "Troubleshooting High CPU in IIS Worker Processes",
+      "excerpt": "A practical guide to isolating high CPU in w3wp.exe and collecting the right ETW traces or memory dumps without making things worse.",
+      "date": "2024-09-12",
+      "readTime": "4 min read",
+      "tag": "Performance",
+      "likes": 8,
+      "author": "Pradeep Sharma"
+    },
+    {
+      "slug": "cookieless-session-asp-net",
+      "title": "Cookieless Sessions in ASP.NET",
+      "excerpt": "How cookieless sessions embed the session ID in the URL, how to enable them, and the security trade-offs to weigh first.",
+      "date": "2024-09-03",
+      "readTime": "2 min read",
+      "tag": "ASP.NET",
+      "likes": 8,
+      "author": "Pradeep Sharma"
+    },
+    {
+      "slug": "application-initialization-in-iis",
+      "title": "Application Initialization in IIS",
+      "excerpt": "Preload your application before the first request arrives so users never pay the cold-start cost after a deployment.",
+      "date": "2024-08-29",
+      "readTime": "4 min read",
+      "tag": "IIS",
+      "likes": 8,
+      "author": "Pradeep Sharma"
+    },
+    {
+      "slug": "windows-auth-python-flask-iis",
+      "title": "Fetching the Windows Auth User ID in Python Flask on IIS",
+      "excerpt": "Retrieve the Windows Authentication user in a Flask app under HttpPlatformHandler using the x-iis-windowsauthtoken header.",
+      "date": "2024-08-29",
+      "readTime": "2 min read",
+      "tag": "Python",
+      "likes": 8,
+      "author": "Pradeep Sharma"
+    },
+    {
+      "slug": "http-503-service-unavailable-iis",
+      "title": "Resolving HTTP 503 Service Unavailable in IIS",
+      "excerpt": "Why a stopped application pool returns a 503, how Rapid-Fail Protection works, and how to trace the real cause from the event logs.",
+      "date": "2024-08-26",
+      "readTime": "3 min read",
+      "tag": "IIS",
+      "likes": 8,
+      "author": "Pradeep Sharma"
+    },
+    {
+      "slug": "iis-manager-method-not-found",
+      "title": "IIS Manager GUI Not Working (Method Not Found)",
+      "excerpt": "Fixing the \"Method not found: get_StartMode()\" error in IIS Manager caused by a stale Microsoft.Web.Administration.dll in the GAC.",
+      "date": "2023-11-27",
+      "readTime": "2 min read",
+      "tag": "IIS",
+      "likes": 8,
+      "author": "Pradeep Sharma"
+    },
+    {
+      "slug": "event-id-5186-was",
+      "title": "Understanding Event ID 5186 from WAS",
+      "excerpt": "What the WAS idle-timeout shutdown event really means, and how to tune the Idle Timeout to balance resources and availability.",
+      "date": "2024-08-27",
+      "readTime": "3 min read",
+      "tag": "IIS",
+      "likes": 7,
+      "author": "Pradeep Sharma"
+    },
+    {
+      "slug": "http-413-request-entity-too-large",
+      "title": "Resolving HTTP 413 Request Entity Too Large in IIS",
+      "excerpt": "Configure IIS, ASP.NET, and WCF to accept large uploads and data-heavy requests without hitting the 413 size limit.",
+      "date": "2024-08-26",
+      "readTime": "3 min read",
+      "tag": "IIS",
+      "likes": 7,
+      "author": "Pradeep Sharma"
+    },
+    {
+      "slug": "troubleshooting-iis-500-httperrors",
+      "title": "Troubleshooting IIS 500 Errors with httpErrors",
+      "excerpt": "Tell IIS errors from .NET errors, and learn when to reach for customErrors versus httpErrors to surface the real 500 cause.",
+      "date": "2024-10-15",
+      "readTime": "3 min read",
+      "tag": "Troubleshooting",
+      "likes": 2,
+      "author": "Pradeep Sharma"
+    }
+  ]
+}
